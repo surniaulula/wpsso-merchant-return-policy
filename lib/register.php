@@ -94,9 +94,9 @@ if ( ! class_exists( 'WpssoMrpRegister' ) ) {
 					switch_to_blog( $blog_id );
 
 					call_user_func_array( $method, array( $args ) );
+				
+					restore_current_blog();
 				}
-
-				restore_current_blog();
 
 			} else {
 

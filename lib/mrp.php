@@ -28,7 +28,7 @@ if ( ! class_exists( 'WpssoMrpMrp' ) ) {
 		 */
 		public static function get_names() {
 
-			$wpsso =& Wpsso::get_instance();
+			$wpsso = Wpsso::get_instance();
 
 			if ( $wpsso->debug->enabled ) {
 
@@ -63,7 +63,7 @@ if ( ! class_exists( 'WpssoMrpMrp' ) ) {
 		 */
 		public static function get_id( $mrp_id, $mixed = 'current', $opt_key = false ) {
 
-			$wpsso =& Wpsso::get_instance();
+			$wpsso = Wpsso::get_instance();
 
 			if ( $wpsso->debug->enabled ) {
 
