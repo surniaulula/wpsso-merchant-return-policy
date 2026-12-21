@@ -12,7 +12,7 @@ Requires Plugins: wpsso
 Requires PHP: 7.4.33
 Requires At Least: 6.0
 Tested Up To: 7.2
-Stable Tag: 4.1.0
+Stable Tag: 4.2.0
 
 Manage Merchant Return Policies for Google Merchant listings and Schema markup.
 
@@ -87,7 +87,7 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 
 <h3>Changelog / Release Notes</h3>
 
-**Version 4.2.0-rc.1 (2026/12/21)**
+**Version 4.2.0 (2026/12/21)**
 
 * **New Features**
 	* None.
@@ -100,7 +100,7 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 * **Requires At Least**
 	* PHP v7.4.33.
 	* WordPress v6.0.
-	* WPSSO Core v22.10.0-rc.1.
+	* WPSSO Core v22.10.0.
 
 **Version 4.1.0 (2026/12/20)**
 
@@ -138,7 +138,7 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 
 == Upgrade Notice ==
 
-= 4.2.0-rc.1 =
+= 4.2.0 =
 
 (2026/12/21) Updated instantiation syntax for PHP 7/8+.
 
